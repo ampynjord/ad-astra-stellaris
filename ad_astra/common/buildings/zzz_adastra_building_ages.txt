@@ -337,6 +337,7 @@ building_necrophage_elevation_chamber = {
 	triggered_desc = {
 		text = necrophage_elevation_timer_tooltip
 		trigger = {
+			exists = carrier
 			has_carrier_flag = necrophage_elevation_timer
 		}
 	}
@@ -489,6 +490,7 @@ building_necrophage_house_of_apotheosis = {
 		text = necrophage_elevation_timer_tooltip
 		trigger = {
 			has_carrier_flag = necrophage_elevation_timer
+			exists = carrier
 		}
 	}
 }
@@ -3627,7 +3629,7 @@ building_toxic_bath = {
 			OR = {
 				AND = {
 					is_regular_empire = yes
-					is_individual_machine = no
+					is_synthetic_empire = no
 				}
 				has_valid_civic = civic_machine_servitor
 			}
@@ -3640,7 +3642,12 @@ building_toxic_bath = {
 			owner = {
 				OR = {
 					is_toxic_baths_empire = no
-					is_individual_machine = yes
+					AND = {
+						is_synthetic_empire = yes
+						NOT = {
+							has_valid_civic = civic_machine_servitor
+						}
+					}
 					AND = {
 						is_regular_empire = no
 						NOT = {

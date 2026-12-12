@@ -2,6 +2,40 @@
 
 All notable player-facing changes are recorded here. Dates use ISO format.
 
+## 1.4.1-beta.1 — "Galileo" — 2026-12-13
+
+> Public beta for Stellaris 4.6.2 "Cygnus". Includes Simplified Chinese localisation and all 1.4.0-beta.9 through beta.15 fixes.
+
+### Added
+
+- Simplified Chinese localisation for all age buildings, technologies, events and UI.
+
+### Changed
+
+- Stellaris 4.6.2 "Cygnus" compatibility — all vanilla overrides regenerated on 4.6.2 files.
+
+### Fixed
+
+- No-moon home systems no longer stall at the First Launch stage; the deep probe closes it automatically.
+- State Academy and Dread Encampment (civic buildings) are granted only once; no monthly reappearances after demolition.
+- Reclaim Our Sky purchase price (1500 energy + 500 alloys) is now correctly transferred to the occupant.
+- Small energy reserve before Electricity prevents the Industrial start energy crisis.
+- Awakening chapters (Commission, Schism, Answer?, We Know) now fire reliably via monthly check when awareness rises passively.
+- Earth infrastructure blocker no longer applied twice at Machine Age start.
+- Era district upkeep no longer logs script errors on unowned colonies.
+- All Galactic Community notifications hidden from confined civilizations (including invitation to found it).
+- Outpost stall fixed: Builder delivery now creates a bare outpost and grants Starbase Construction so you can upgrade it to a starport.
+- Stellaris 4.5.3 specialization conversions restored (Mixed Industry, Civilian Industry, Administrative Hub, Knights of the Toxic God settled worlds).
+- Orbital Construction message no longer claims the system survey is complete.
+- Destroyed empire / Galactic Community invitation notifications no longer reach confined civilizations.
+- Space milestone tooltips (First Suborbital Launch, First Satellite, Crewed Flight, First Lunar Landing) now show English headings in English interface.
+
+### Known issues
+
+- While another empire holds your home system, your homeworld leaves the outliner. It stays yours and reachable from the galaxy map.
+
+---
+
 ## 1.4.0 — "Galileo" — 2026-11-14
 
 > Stable release for Stellaris 4.5 "Cygnus", tested on 4.5.4. It gathers the

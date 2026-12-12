@@ -5,24 +5,31 @@
 
 Ad Astra turns Stellaris into a historical ascent. Begin as a [b]pre-FTL civilization[/b], choose how far back your story starts, and build the knowledge, economy and orbital infrastructure needed to join a galaxy that has never stopped moving.
 
-[b]No DLC required.[/b] English and French included.
+[b]No DLC required.[/b] English, French and Simplified Chinese included.
 
 [b]How to play:[/b] create or edit an empire and choose the [b]Ad Astra[/b] origin. Without it, the game starts normally. Start a new game after updating.
 
 [hr][/hr]
-[h2]1.4 "Galileo"[/h2]
+[h2]1.4.1 "Galileo"[/h2]
 
-The biggest update so far.
+Stellaris 4.6.2 compatibility and Simplified Chinese localisation. Includes all 1.4 "Galileo" beta fixes:
 
 [list]
-[*][b]Research drives the ascent.[/b] Every period technology advances the Ascent situation through a historical prerequisite tree, and states exactly what it unlocks.
-[*]Your empire is a [b]true pre-FTL civilization[/b] in the engine's eyes: era crest, awareness, observation posts, and first contact seen from the ground.
-[*][b]Awareness told from the ground:[/b] four chapters follow your awareness level, and sightings, signals and abductions only happen when someone is actually watching.
-[*]Star empires you detect [b]stay unknown[/b] until someone introduces themselves.
-[*]The Early Space Age is paced by your [b]telescopes[/b]: astronomy charts new systems without surveying them.
-[*][b]Living under an occupied sky:[/b] if another empire takes your home system, reclaim it through a negotiation decided by its ethics — or by war.
-[*]A [b]Legacy of the Ascent[/b] that grows with how far back you started, plus one specialization of your choice at emergence, and a free government reform.
-[*]Original icons and event artwork, and a full English and French text pass.
+[*][b]Simplified Chinese localisation[/b] for all age buildings, technologies, events and UI.
+[*][b]Stellaris 4.6.2 "Cygnus" compatibility[/b] — all vanilla overrides regenerated on 4.6.2 files.
+[*][b]No-moon home systems no longer stall[/b] at the First Launch stage; the deep probe closes it automatically.
+[*][b]State Academy and Dread Encampment[/b] (civic buildings) are granted only once; no monthly reappearances after demolition.
+[*][b]Reclaim Our Sky purchase price[/b] (1500 energy + 500 alloys) is now correctly transferred to the occupant.
+[*][b]Small energy reserve[/b] before Electricity prevents the Industrial start energy crisis.
+[*][b]Awakening chapters[/b] (Commission, Schism, Answer?, We Know) now fire reliably via monthly check when awareness rises passively.
+[*][b]Earth infrastructure blocker[/b] no longer applied twice at Machine Age start.
+[*][b]Era district upkeep[/b] no longer logs script errors on unowned colonies.
+[*][b]All Galactic Community notifications[/b] hidden from confined civilizations (including invitation to found it).
+[*][b]Outpost stall fixed:[/b] Builder delivery now creates a bare outpost and grants Starbase Construction so you can upgrade it to a starport.
+[*][b]Stellaris 4.5.3 specialization conversions[/b] restored (Mixed Industry, Civilian Industry, Administrative Hub, Knights of the Toxic God settled worlds).
+[*][b]Orbital Construction message[/b] no longer claims the system survey is complete.
+[*][b]Destroyed empire / Galactic Community invitation notifications[/b] no longer reach confined civilizations.
+[*][b]Space milestone tooltips[/b] (First Suborbital Launch, First Satellite, Crewed Flight, First Lunar Landing) now show English headings in English interface.
 [/list]
 
 [hr][/hr]
@@ -50,7 +57,7 @@ There is no gifted fleet and no magical leap from a launchpad to an empire.
 [hr][/hr]
 [h2]Compatibility and support[/h2]
 
-[b]Stellaris v4.5.x[/b] (tested on 4.5.4) · No DLC required · Achievements disabled · Start a new game after a major update.
+[b]Stellaris v4.6.x[/b] (tested on 4.6.2) · No DLC required · Achievements disabled · Start a new game after a major update.
 
 The mod overrides early technologies, selected civilian ships, scripted empire triggers, several casus belli and war goals, and focus cards. Those are the most likely conflict points.
 

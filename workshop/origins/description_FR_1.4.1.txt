@@ -1,0 +1,78 @@
+[h1]Ad Astra — Origins[/h1]
+[i]Per aspera ad astra — par les épreuves, jusqu'aux étoiles.[/i]
+
+[quote]Tous les autres commencent avec une flotte. Vous commencez avec un monde — et la première question est de savoir s'il peut regarder au-delà de son horizon.[/quote]
+
+Ad Astra transforme Stellaris en ascension historique. Commencez comme une [b]civilisation pré-PRL[/b], choisissez à quelle époque débute votre histoire, puis bâtissez les savoirs, l'économie et les infrastructures orbitales nécessaires pour rejoindre une galaxie qui, elle, ne vous a pas attendu.
+
+[b]Aucun DLC requis.[/b] Français, anglais et chinois simplifié inclus.
+
+[b]Pour jouer :[/b] créez ou modifiez un empire et choisissez l'origine [b]Ad Astra[/b]. Sans elle, la partie démarre normalement. Commencez une nouvelle partie après la mise à jour.
+
+[hr][/hr]
+[h2]1.4.1 « Galileo »[/h2]
+
+Compatibilité Stellaris 4.6.2 et localisation chinois simplifié. Inclut tous les correctifs des bêtas 1.4 « Galileo » :
+
+[list]
+[*][b]Localisation chinois simplifié[/b] pour tous les bâtiments d'époque, technologies, événements et l'interface.
+[*][b]Compatibilité Stellaris 4.6.2 « Cygnus »[/b] — toutes les surcharges vanilla régénérées sur les fichiers 4.6.2.
+[*][b]Systèmes sans lune : plus de blocage[/b] à l'étape Premier Lancement ; la sonde profonde la conclut automatiquement.
+[*][b]Académie d'État et Camp des Reanimated Armies[/b] (bâtiments civiques) rendus une seule fois ; plus de réapparitions mensuelles après démolition.
+[*][b]Prix d'achat du ciel (Reclaim Our Sky)[/b] (1500 énergie + 500 alliages) correctement versé à l'occupant.
+[*][b]Petite réserve d'énergie[/b] avant l'Électricité évite la crise énergétique du départ Industriel.
+[*][b]Chapitres d'éveil[/b] (Commission, Schisme, Réponse ?, Nous Savons) tirent désormais fiablement via une vérification mensuelle lors de la montée passive de l'éveil.
+[*][b]Blocage infrastructure Terre[/b] plus appliqué deux fois au début de l'Âge de la Machine.
+[*][b]Entretien d'époque des districts[/b] ne logue plus d'erreurs script sur les colonies sans propriétaire.
+[*][b]Toutes les notifications de la Communauté Galactique[/b] masquées aux civilisations confinées (invitation à la fonder incluse).
+[*][b]Blocage à l'avant-poste corrigé :[/b] la livraison du Bâtisseur crée un avant-poste nu et octroie Construction de base stellaire pour le passer en port stellaire.
+[*][b]Conversions de spécialisation 4.5.3[/b] restaurées (Industrie mixte, Industrie civile, Pôle administratif, mondes établis des Chevaliers du Dieu toxique).
+[*][b]Message du programme orbital[/b] ne prétend plus que le relevé du système est achevé.
+[*][b]Notifications d'empire détruit / invitation Communauté Galactique[/b] n'atteignent plus les civilisations confinées.
+[*][b]Infobulles des jalons spatiaux[/b] (Premier Lancement Suborbital, Premier Satellite, Vol Habité, Premier Alunissage) affichent désormais les titres anglais dans l'interface anglaise.
+[/list]
+
+[hr][/hr]
+[h2]L'ascension[/h2]
+
+[list]
+[*][b]Dix âges de départ[/b], de la Pierre aux débuts de l'espace. Plus le départ est ancien, plus la marche est difficile — et plus l'Héritage final est fort.
+[*][b]250 technologies d'époque originales[/b] dans les trois domaines. Chaque âge est un véritable arbre de recherche aux prérequis cohérents.
+[*][b]Une économie qui apparaît avec son temps.[/b] Le bronze introduit les alliages, la vapeur les biens de consommation, l'électricité l'énergie. Capitales, bâtiments et spécialisations se débloquent par les découvertes qui les rendent possibles.
+[/list]
+
+[hr][/hr]
+[h2]L'Âge spatial[/h2]
+
+Pas de flotte offerte, ni de saut magique entre le pas de tir et l'empire galactique.
+
+[list]
+[*][b]Astronomie :[/b] observatoire, radiotélescope, télescope spatial.
+[*][b]Premiers pas :[/b] lancement suborbital, premier satellite, vol habité, alunissage si votre système a une lune, puis sonde profonde.
+[*]Lancez un [b]vaisseau scientifique sous-luminique[/b] et prospectez votre système natal sur vos ordres.
+[*]Construisez un [b]vaisseau de construction[/b], puis faites de votre premier avant-poste un port stellaire équipé de modules et de stations.
+[*]Achevez le [b]programme hyperspatial[/b] et recherchez l'Hyperpropulsion pour émerger comme empire spatial.
+[/list]
+
+[hr][/hr]
+[h2]Compatibilité et support[/h2]
+
+[b]Stellaris v4.6.x[/b] (testé en 4.6.2) · Aucun DLC requis · Succès désactivés · Nouvelle partie conseillée après une mise à jour majeure.
+
+Le mod surcharge les technologies précoces, certains vaisseaux civils, des déclencheurs d'empire, plusieurs casus belli et buts de guerre, ainsi que des cartes d'objectifs. Ce sont les points de conflit les plus probables.
+
+[b]Compatibilités signalées :[/b] Gigastructural Engineering & More peut laisser la colonie de départ sans district urbain ; Ethics and Civics Classic peut perturber la chaîne des capitales. Pour un rapport utile, joignez l'ordre de chargement complet, l'âge de départ, la date en jeu et [i]error.log[/i].
+
+[b]Problème connu :[/b] tant qu'un autre empire tient votre système natal, votre planète quitte le panneau latéral. Elle reste à vous et accessible depuis la carte galactique.
+
+[b]Discord :[/b] https://discord.gg/nKP4TfNzNX
+[b]Issues et idées GitHub :[/b] https://github.com/ampynjord/ad-astra-stellaris/issues/new/choose
+
+[hr][/hr]
+[b]Droits d'auteur et distribution officielle[/b]
+
+Ad Astra est © 2026 ampynjord. Utilisez uniquement l'objet Workshop officiel et
+les versions GitHub officielles. Les reuploads, miroirs, versions dérivées et
+la réutilisation du code, des illustrations, icônes, textes ou assets originaux
+d'Ad Astra sont interdits sans autorisation écrite préalable. Signalez toute
+copie suspecte via le menu de signalement Steam ou le Discord officiel.
