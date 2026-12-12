@@ -446,6 +446,30 @@ if {f.replace("_l_french", "") for f in _ffr} != {f.replace("_l_english", "") fo
          % (sorted(_ffr), sorted(_fen)))
 print("  %d cles, parite exacte des deux cotes" % len(_fr))
 
+# 12/12 : controle non bloquant du chinois simplifie : une cle manquante
+# emet un avertissement sans bloquer la sortie ; seules les cles vides ou
+# mal encodees (BOM absent) restent des erreurs.
+_zh_dir = os.path.join(ROOT, "localisation", "simp_chinese")
+if os.path.isdir(_zh_dir):
+    _zh = _loc_keys(_zh_dir)
+    _only_en_zh = sorted(set(_en) - set(_zh))
+    if _only_en_zh:
+        warn("%d cle(s) sans traduction chinois simplifie (non bloquant) : %s"
+             % (len(_only_en_zh), ", ".join(_only_en_zh[:6])))
+    _vides_zh = sorted(k for k, (_f, v) in _zh.items() if not v.strip())
+    if _vides_zh:
+        err("cle(s) chinois simplifie vide(s) : %s" % ", ".join(_vides_zh[:6]))
+    _fzh = {f for f, _v in _zh.values()}
+    _manquants_fichiers = {f.replace("_l_english", "") for f in _fen} - {
+        f.replace("_l_simp_chinese", "") for f in _fzh
+    }
+    if _manquants_fichiers:
+        warn("fichier(s) chinois simplifie absent(s) (non bloquant) : %s"
+             % ", ".join(sorted(_manquants_fichiers)))
+    print("  %d/%d cles en chinois simplifie" % (len(set(_zh) & set(_en)), len(_en)))
+else:
+    warn("dossier localisation/simp_chinese absent (non bloquant)")
+
 # Les titres, descriptions, options et noms de flotte font reference a des
 # cles de localisation. Une cle commune absente des deux langues ne serait pas
 # detectee par la parite seule et apparaitrait brute en jeu.
