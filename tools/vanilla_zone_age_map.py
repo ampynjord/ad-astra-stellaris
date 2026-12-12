@@ -20,6 +20,23 @@ SPECIALIZATION_NAMES = {
     "zone_foundry": ("Industrie lourde", "Heavy Industry"),
 }
 
+# 12/12 : noms en chinois simplifie pour gen_age_techs (absent = non bloquant).
+SPECIALIZATION_NAMES_ZH = {
+    "zone_urban": "城市扩张",
+    "zone_research_unity": "档案馆",
+    "zone_research": "科研聚落",
+    "zone_research_physics": "物理学研究特化",
+    "zone_research_society": "社会学研究特化",
+    "zone_research_engineering": "工程学研究特化",
+    "zone_unity": "行政中心",
+    "zone_unity_spiritualist": "唯心聚落",
+    "zone_fortress": "军事防御工事",
+    "zone_trade": "商业枢纽",
+    "zone_industrial": "混合工业",
+    "zone_factory": "民用工业",
+    "zone_foundry": "重工业",
+}
+
 # (age historique, technologie fondatrice, justification)
 ZONE_AGE = {
     "zone_urban": ("bronze", "tech_adastra_first_city", "Expansion urbaine : les premieres cites concentrent population, logements et construction"),
@@ -80,22 +97,29 @@ STARTING_BUILDINGS_TO_ADD = {
 
 
 def specialization_unlocks():
-    """Retourne les annonces FR/EN deduites des gardes de specialisation."""
+    """Retourne les annonces FR/EN/ZH deduites des gardes de specialisation."""
     out = {}
     for zone, (_age, tech, _why) in ZONE_AGE.items():
         if not tech:
             continue
         fr, en = SPECIALIZATION_NAMES[zone]
+        zh = SPECIALIZATION_NAMES_ZH.get(zone)
         slots = ZONE_BUILDING_SLOTS[zone]
         fr_slots = "%d emplacement%s" % (slots, "" if slots == 1 else "s")
         en_slots = "%d building slot%s" % (slots, "" if slots == 1 else "s")
-        out.setdefault(tech, [[], []])
-        out[tech][0].append("%s (%s)" % (fr, fr_slots))
-        out[tech][1].append("%s (%s)" % (en, en_slots))
+        zh_slots = "%d个建筑槽位" % slots
+        bucket = out.setdefault(tech, [[], [], []])
+        bucket[0].append("%s (%s)" % (fr, fr_slots))
+        bucket[1].append("%s (%s)" % (en, en_slots))
+        if zh and bucket[2] is not None:
+            bucket[2].append("%s（%s）" % (zh, zh_slots))
+        else:
+            bucket[2] = None
     return {
         tech: (
             "Débloque la spécialisation de district : %s." % ", ".join(names[0]),
             "Unlocks district specialization: %s." % ", ".join(names[1]),
+            ("解锁区划特化：%s。" % "、".join(names[2])) if names[2] else None,
         )
         for tech, names in out.items()
     }

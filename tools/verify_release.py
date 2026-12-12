@@ -20,6 +20,7 @@ Ecrit apres deux incidents reels :
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -193,6 +194,91 @@ for mot in ("Citadelle", "Fonderie", "Grenier", "Tribunal", "Moulin",
             "Université", "Universite", "Manufacture", "École", "Ecole"):
     if re.search(r"Unlocks the building: %s" % mot, anglais):
         err("texte anglais : nom de batiment francais « %s »" % mot)
+
+
+# ---------------------------------------------- chinois simplifie (non bloquant)
+# 12/12 : la traduction chinoise est officielle mais secondaire : le FR et l'EN
+# restent les langues de developpement. Une cle ou un fichier manquant emet donc
+# un simple avertissement (non bloquant), tandis qu'un fichier existant casse
+# (BOM absent, entete invalide, syntaxe YAML ou jetons brises) reste une erreur.
+def _analyser_yml_valeurs(chemin):
+    raw = chemin.read_bytes()
+    has_bom = raw.startswith(b"\xef\xbb\xbf")
+    try:
+        texte = (raw[3:] if has_bom else raw).decode("utf-8", errors="strict")
+    except UnicodeDecodeError as exc:
+        return has_bom, None, None, ["UTF-8 invalide (%s)" % exc]
+    lignes = texte.splitlines()
+    entete = lignes[0] if lignes else ""
+    valeurs = {}
+    syntaxes = []
+    for num, ligne in enumerate(lignes[1:], start=2):
+        if not ligne.strip() or ligne.lstrip().startswith("#"):
+            continue
+        m = re.match(r'^\s*([A-Za-z0-9_.-]+):\d*\s+"(.*)"(?:\s*#.*)?$', ligne)
+        if not m:
+            syntaxes.append("ligne %d : syntaxe invalide" % num)
+            continue
+        valeurs[m.group(1)] = m.group(2)
+    return has_bom, entete, valeurs, syntaxes
+
+
+def _jetons_loc(val):
+    return (
+        Counter(re.findall(r"\$[^$\n]+\$", val)),
+        Counter(re.findall(r"\[[^\]\n]+\]", val)),
+        Counter(re.findall(r"£[A-Za-z0-9_]+£", val)),
+        Counter(re.findall(r"§[A-Za-z!]", val)),
+        val.count('\\"'),
+    )
+
+
+for mod in mods:
+    dossier = RACINE / mod["source"] / "localisation"
+    zh_dir = dossier / "simp_chinese"
+    if not zh_dir.is_dir():
+        warn("%s : dossier localisation/simp_chinese absent (non bloquant)" % mod["cle"])
+        continue
+
+    en_files = sorted((dossier / "english").glob("*.yml"))
+    attendus_zh = {en.name.replace("_l_english.yml", "_l_simp_chinese.yml") for en in en_files}
+    for zh_extra in sorted(zh_dir.glob("*.yml")):
+        if zh_extra.name not in attendus_zh:
+            warn("%s : fichier chinois orphelin %s (non bloquant)" % (mod["cle"], zh_extra.name))
+
+    for en in en_files:
+        zh = zh_dir / en.name.replace("_l_english.yml", "_l_simp_chinese.yml")
+        if not zh.exists():
+            warn("%s : %s sans equivalent chinois simplifie (non bloquant)" % (mod["cle"], en.name))
+            continue
+
+        bom_ok, entete_zh, val_zh, err_syn = _analyser_yml_valeurs(zh)
+        if not bom_ok:
+            err("%s : BOM UTF-8 absent" % zh.name)
+        if entete_zh != "l_simp_chinese:":
+            err("%s : entete attendu 'l_simp_chinese:', recu %r" % (zh.name, entete_zh))
+        for msg in err_syn[:5]:
+            err("%s : %s" % (zh.name, msg))
+        if val_zh is None:
+            continue
+
+        _, _, val_en, _ = _analyser_yml_valeurs(en)
+        ken = set(val_en or {})
+        kzh = set(val_zh)
+        manquants = sorted(ken - kzh)
+        if manquants:
+            warn("%s : %d cle(s) sans traduction chinoise (non bloquant : %s...)"
+                 % (zh.name, len(manquants), ", ".join(manquants[:3])))
+        surplus = sorted(kzh - ken)
+        if surplus:
+            warn("%s : %d cle(s) absente(s) de l'anglais (non bloquant : %s...)"
+                 % (zh.name, len(surplus), ", ".join(surplus[:3])))
+
+        for k in sorted(ken & kzh):
+            if not val_zh[k].strip():
+                err("%s : valeur vide pour %s" % (zh.name, k))
+            elif _jetons_loc(val_zh[k]) != _jetons_loc(val_en[k]):
+                err("%s : divergence de jetons/balises/guillemets sur %s" % (zh.name, k))
 
 
 # --------------------------------------------------------------------- sortie

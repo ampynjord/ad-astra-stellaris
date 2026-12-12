@@ -25,7 +25,7 @@ CITY_ZONE_SLOT_TECH = {
 
 
 def city_zone_slot_unlocks():
-    """Retourne les annonces FR/EN des emplacements urbains progressifs."""
+    """Retourne les annonces FR/EN/ZH des emplacements urbains progressifs."""
     out = {}
     for index, (_slot, (tech, _loc, _why)) in enumerate(
             CITY_ZONE_SLOT_TECH.items(), start=1):
@@ -33,5 +33,6 @@ def city_zone_slot_unlocks():
         out[tech] = (
             "Débloque le %s emplacement de spécialisation urbaine." % ordinal,
             "Unlocks urban specialization slot %d." % index,
+            "解锁都市特化槽位%d。" % index,
         )
     return out
