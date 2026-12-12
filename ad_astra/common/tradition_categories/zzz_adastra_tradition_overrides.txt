@@ -43,6 +43,10 @@ tradition_adaptability = {
 			has_ethic = ethic_fanatic_xenophobe
 		}
 		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_xenophobe
+		}
+		modifier = {
 			factor = 2.5
 			is_hive_empire = yes
 		}
@@ -245,6 +249,10 @@ tradition_diplomacy = {
 			has_ethic = ethic_fanatic_xenophile
 		}
 		modifier = {
+			factor = 8
+			has_ethic = ethic_absolute_xenophile
+		}
+		modifier = {
 			factor = 0
 			OR = {
 				is_xenophobe = yes
@@ -312,6 +320,10 @@ tradition_discovery = {
 		modifier = {
 			factor = @ap_pending_tradition_suppress
 			has_ap_pending = yes
+		}
+		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_materialist
 		}
 	}
 }
@@ -411,6 +423,10 @@ tradition_domination = {
 			factor = @ap_pending_tradition_suppress
 			has_ap_pending = yes
 		}
+		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_authoritarian
+		}
 	}
 }
 
@@ -474,6 +490,10 @@ tradition_enmity = {
 		modifier = {
 			factor = 2.0
 			is_fanatic = yes
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 		modifier = {
 			factor = 1.5
@@ -626,6 +646,10 @@ tradition_unyielding = {
 			has_ethic = ethic_fanatic_pacifist
 		}
 		modifier = {
+			factor = 20
+			has_ethic = ethic_absolute_pacifist
+		}
+		modifier = {
 			factor = 4
 			has_valid_civic = civic_inwards_perfection
 		}
@@ -690,6 +714,10 @@ tradition_harmony = {
 			has_ethic = ethic_fanatic_egalitarian
 		}
 		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_egalitarian
+		}
+		modifier = {
 			factor = 2
 			has_ethic = ethic_authoritarian
 		}
@@ -698,12 +726,20 @@ tradition_harmony = {
 			has_ethic = ethic_fanatic_authoritarian
 		}
 		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_authoritarian
+		}
+		modifier = {
 			factor = 2
 			has_ethic = ethic_spiritualist
 		}
 		modifier = {
 			factor = 3
 			has_ethic = ethic_fanatic_spiritualist
+		}
+		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_spiritualist
 		}
 		modifier = {
 			factor = 3
@@ -799,6 +835,10 @@ tradition_politics = {
 			has_ethic = ethic_fanatic_xenophile
 		}
 		modifier = {
+			factor = 9
+			has_ethic = ethic_absolute_xenophile
+		}
+		modifier = {
 			factor = 3
 			has_ethic = ethic_pacifist
 		}
@@ -807,12 +847,20 @@ tradition_politics = {
 			has_ethic = ethic_fanatic_pacifist
 		}
 		modifier = {
+			factor = 9
+			has_ethic = ethic_absolute_pacifist
+		}
+		modifier = {
 			factor = 0.5
 			has_ethic = ethic_xenophobe
 		}
 		modifier = {
 			factor = 0.25
 			has_ethic = ethic_fanatic_xenophobe
+		}
+		modifier = {
+			factor = 0.1
+			has_ethic = ethic_absolute_xenophobe
 		}
 		modifier = {
 			factor = 0
@@ -862,7 +910,7 @@ tradition_prosperity = {
 
 	ai_weight = {
 		factor = 20
-		
+
 		modifier = {
 			factor = 2
 			has_ethic = ethic_pacifist
@@ -874,6 +922,10 @@ tradition_prosperity = {
 		modifier = {
 			factor = @ap_pending_tradition_suppress
 			has_ap_pending = yes
+		}
+		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_pacifist
 		}
 	}
 }
@@ -961,6 +1013,10 @@ tradition_subterfuge = {
 			has_ethic = ethic_fanatic_xenophobe
 		}
 		modifier = {
+			factor = 2.5
+			has_ethic = ethic_absolute_xenophobe
+		}
+		modifier = {
 			factor = 10
 			has_valid_civic = civic_hive_bodysnatcher
 		}
@@ -1019,12 +1075,20 @@ tradition_supremacy = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 2
 			has_ethic = ethic_xenophobe
 		}
 		modifier = {
 			factor = 3
 			has_ethic = ethic_fanatic_xenophobe
+		}
+		modifier = {
+			factor = 4
+			has_ethic = ethic_absolute_xenophobe
 		}
 		modifier = {
 			factor = 5

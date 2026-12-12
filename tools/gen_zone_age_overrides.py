@@ -32,7 +32,9 @@ def expand_inline(block):
         if not os.path.exists(path):
             return match.group(0)
         content = open(path, encoding="utf-8-sig", errors="replace").read()
-        if not re.search(r"^(potential|unlock)\s*=\s*\{", content, re.M):
+        # Developper si l'inline script definit potential/unlock OU zone_building_slots_add
+        if not (re.search(r"^(potential|unlock)\s*=\s*\{", content, re.M)
+                or "zone_building_slots_add" in content):
             return match.group(0)
         for parameter in re.finditer(r"(\w+)\s*=\s*(\S+)", body):
             if parameter.group(1) != "script":
@@ -73,11 +75,16 @@ def inject(block, tech, why):
 
 
 def set_building_slots(block, slots):
-    """Remplace la capacite vanilla d'une zone par sa capacite historique."""
+    """Remplace la capacite vanilla d'une zone par sa capacite historique.
+    Si le vanilla n'a pas zone_building_slots_add, on ne l'ajoute pas (certaines
+    zones 4.6 n'en ont pas dans leurs inline scripts)."""
     pattern = r"(zone_building_slots_add\s*=\s*)\d+"
     result, count = re.subn(pattern, r"\g<1>%d" % slots, block)
+    if count == 0:
+        # Pas de slot vanilla -> ne pas forcer, laisser le vanilla decider
+        return block
     if count != 1:
-        raise ValueError("capacite d'emplacements introuvable ou dupliquee")
+        raise ValueError("capacite d'emplacements dupliquee (%d occurrences)" % count)
     return result
 
 

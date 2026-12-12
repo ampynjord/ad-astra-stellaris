@@ -1,15 +1,5 @@
-# Ad Astra - Overrides generes : techs de tier 1 et 2.
-#
-# 16/08 - LES DEUX PALIERS NE SONT PLUS TRAITES PAREIL. Retour de cooldude808 :
-# « in early space age I researched things I should not have i.e. terraforming,
-# battleships ». Diagnostic : le palier 1 s'ouvrait a l'Age spatial, six technos
-# suffisaient a ouvrir le palier 2, six de plus le palier 3 - et le palier 3
-# n'est surcharge par personne. La terraformation y est.
-#
-# Desormais : le palier 1 s'ouvre a l'Age spatial, le palier 2 attend
-# L'EMERGENCE. Comme le palier 3 exige six technos de palier 2 deja cherchees,
-# il ne s'ouvre jamais pendant le confinement. Le verrou se ferme tout seul,
-# sans avoir a enumerer les centaines de technos de palier 3 et au-dela.
+# Ad Astra - Technologies de palier 1 et 2 verrouillees jusqu'a l'emergence,
+# sauf les exceptions historiques de vanilla_tech_age_map.py.
 # Genere par tools/gen_tier1_overrides.py - NE PAS EDITER A LA MAIN.
 
 # source vanilla : 00_ancient_relics_tech.txt
@@ -50,7 +40,7 @@ tech_arcane_deciphering = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -103,7 +93,7 @@ tech_archeology_lab_ancrel = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -122,7 +112,7 @@ tech_archaeostudies = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -187,7 +177,7 @@ tech_rift_sphere = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -210,7 +200,7 @@ tech_astral_harvesting = {
 	}
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -289,12 +279,9 @@ tech_mauler_build_speed = {
 	prerequisites = { "tech_maulers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -329,12 +316,9 @@ tech_mauler_growth_1 = {
 	prerequisites = { "tech_maulers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -397,12 +381,9 @@ tech_mauler_growth_2 = {
 	prerequisites = { "tech_mauler_growth_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -459,12 +440,9 @@ tech_weaver_build_speed = {
 	prerequisites = { "tech_weavers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -499,7 +477,7 @@ tech_weaver_growth_1 = {
 	prerequisites = { "tech_weavers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -562,7 +540,7 @@ tech_weaver_growth_2 = {
 	prerequisites = { "tech_weaver_growth_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -621,12 +599,9 @@ tech_weaver_bio_healing_1 = {
 	prerequisites = { "tech_weavers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -666,7 +641,7 @@ tech_weaver_bio_healing_2 = {
 	prerequisites = { "tech_weaver_bio_healing_1" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -711,7 +686,7 @@ tech_weaver_bio_evasion_2 = {
 	prerequisites = { "tech_weaver_bio_evasion_1" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -756,12 +731,9 @@ tech_weaver_bio_fire_rate_1 = {
 	prerequisites = { "tech_weavers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -801,7 +773,7 @@ tech_weaver_bio_fire_rate_2 = {
 	prerequisites = { "tech_weaver_bio_fire_rate_1" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -846,12 +818,9 @@ tech_weaver_bio_confuser_1 = {
 	prerequisites = { "tech_weavers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -891,7 +860,7 @@ tech_weaver_bio_confuser_2 = {
 	prerequisites = { "tech_weaver_bio_confuser_1" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -936,7 +905,7 @@ tech_weaver_bio_anti_evasion_2 = {
 	prerequisites = { "tech_weaver_bio_anti_evasion_1" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -981,12 +950,9 @@ tech_weaver_bio_anti_fire_rate_1 = {
 	prerequisites = { "tech_weavers" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = yes
@@ -1026,7 +992,7 @@ tech_weaver_bio_anti_fire_rate_2 = {
 	prerequisites = { "tech_weaver_bio_anti_fire_rate_1" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1078,7 +1044,7 @@ tech_storm_manipulation = {
 	prerequisites = { "tech_industrial_storm_protection" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1133,12 +1099,9 @@ tech_industrial_storm_protection = {
 	weight = @tier1weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_cosmic_storms_dlc = yes
@@ -1214,7 +1177,7 @@ tech_advanced_industrial_storm_protection = {
 	prerequisites = { "tech_industrial_storm_protection" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1287,12 +1250,9 @@ tech_storm_prediction_1 = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_cosmic_storms_dlc = yes
@@ -1318,7 +1278,7 @@ tech_storm_prediction_1 = {
 		}
 	}
 
-	gateway = tech_storm_prediction
+	gateway = tech_storm_location_prediction
 
 	ai_weight = {
 		weight = 1
@@ -1347,12 +1307,9 @@ tech_ship_hull_storm_breaker_1 = {
 	prerequisites = { "tech_storm_prediction_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_cosmic_storms_dlc = yes
@@ -1409,7 +1366,7 @@ tech_ship_hull_storm_breaker_2 = {
 	prerequisites = { "tech_ship_hull_storm_breaker_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1467,12 +1424,9 @@ tech_ship_storm_weapons_1 = {
 	prerequisites = { "tech_storm_prediction_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_cosmic_storms_dlc = yes
@@ -1528,7 +1482,7 @@ tech_ship_storm_weapons_2 = {
 	prerequisites = { "tech_ship_storm_weapons_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1585,12 +1539,9 @@ tech_gargantuan_evolution = {
 		planet_jobs_energy_produces_mult = 0.05
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -1609,7 +1560,7 @@ tech_repeatable_lcluster_clue = {
 	weight = 70
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1671,7 +1622,7 @@ tech_experimental_subspace_navigation = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1691,7 +1642,7 @@ tech_destroyers = {
 	gateway = ship
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1756,12 +1707,9 @@ tech_corvette_build_speed = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = no
@@ -1808,12 +1756,9 @@ tech_corvette_hull_1 = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = no
@@ -1859,7 +1804,7 @@ tech_corvette_hull_2 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1919,7 +1864,7 @@ tech_destroyer_build_speed = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -1967,7 +1912,7 @@ tech_destroyer_hull_1 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2017,7 +1962,7 @@ tech_starbase_3 = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2121,7 +2066,7 @@ tech_modular_engineering = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2164,15 +2109,11 @@ tech_strike_craft_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
-		# 1.3 : et seulement si on peut construire des vaisseaux.
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_gameplay_vaisseaux = yes
@@ -2216,7 +2157,7 @@ tech_strike_craft_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2264,12 +2205,9 @@ tech_ship_armor_2 = {
 		inline_script = "ai/armor_preference_weight"
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -2315,7 +2253,7 @@ tech_ship_armor_3 = {
 		inline_script = "ai/armor_preference_weight"
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2341,7 +2279,7 @@ tech_crystal_armor_1 = {
 		inline_script = "ai/damage_reduction_preference_weight"
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2366,7 +2304,7 @@ tech_armor_hardeners_1 = {
 		inline_script = "ai/armor_preference_weight"
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2425,7 +2363,7 @@ tech_thrusters_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2459,7 +2397,7 @@ tech_defense_platform_hull_1 = {
 		shipsize_military_station_small_hull_mult = 0.1
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2502,14 +2440,25 @@ tech_powered_exoskeletons = {
 			is_spiritualist = no
 			is_hive_empire = no
 		}
+		modifier = {
+			factor = 3
+			is_regular_empire = yes
+			is_individual_machine = no
+			NOT = {
+				has_policy_flag = robots_outlawed
+			}
+			OR = {
+				is_materialist = yes
+				NOT = {
+					has_ascension_perk = ap_engineered_evolution
+				}
+			}
+		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -2548,12 +2497,9 @@ tech_space_mining_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -2592,12 +2538,9 @@ tech_space_mining_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -2636,7 +2579,7 @@ tech_space_mining_3 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2677,7 +2620,7 @@ tech_space_mining_4 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2726,7 +2669,7 @@ tech_mining_1 = {
 		factor = @ai_mining_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_machine = yes
@@ -2764,7 +2707,7 @@ tech_mining_2 = {
 		factor = @ai_mining_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_atomic = yes
@@ -2816,7 +2759,7 @@ tech_mineral_purification_1 = {
 		factor = @ai_mining_building_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_space = yes
@@ -2863,7 +2806,7 @@ tech_mineral_purification_2 = {
 		factor = @ai_mining_building_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_atomic = yes
@@ -2912,7 +2855,7 @@ tech_alloys_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_machine = yes
@@ -2939,7 +2882,7 @@ tech_advanced_metallurgy_1 = {
 
 	ai_weight = { }
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -2959,7 +2902,7 @@ tech_luxuries_1 = {
 	# Unlocks better consumer goods buildings
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_industrial = yes
@@ -2999,12 +2942,9 @@ tech_engineering_1 = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_wilderness_empire = no
@@ -3054,7 +2994,7 @@ tech_engineering_2 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3114,12 +3054,9 @@ tech_robotic_workers = {
 	feature_flags = { robots }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		NOR = {
@@ -3136,10 +3073,7 @@ tech_robotic_workers = {
 		}
 		modifier = {
 			factor = 0.5
-			OR = {
-				has_ethic = "ethic_spiritualist"
-				has_ethic = "ethic_fanatic_spiritualist"
-			}
+			is_spiritualist = yes
 		}
 		modifier = {
 			factor = 2
@@ -3169,6 +3103,19 @@ tech_robotic_workers = {
 			factor = 1000
 			has_origin = origin_synthetic_fertility
 		}
+		modifier = {
+			factor = 3
+			is_regular_empire = yes
+			NOT = {
+				has_policy_flag = robots_outlawed
+			}
+			OR = {
+				is_materialist = yes
+				NOT = {
+					has_ascension_perk = ap_engineered_evolution
+				}
+			}
+		}
 	}
 }
 
@@ -3186,7 +3133,7 @@ tech_droid_workers = {
 	feature_flags = { droids }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3204,10 +3151,7 @@ tech_droid_workers = {
 		}
 		modifier = {
 			factor = 0.5
-			OR = {
-				has_ethic = "ethic_spiritualist"
-				has_ethic = "ethic_fanatic_spiritualist"
-			}
+			is_spiritualist = yes
 		}
 		modifier = {
 			factor = 2
@@ -3259,7 +3203,7 @@ tech_integrated_cybernetics = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3327,15 +3271,11 @@ tech_afterburners_1 = {
 	ai_weight = {
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
-		# 1.3 : et seulement si on peut construire des vaisseaux.
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_gameplay_vaisseaux = yes
@@ -3379,7 +3319,7 @@ tech_assembly_pattern = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3396,7 +3336,7 @@ tech_housing_1 = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3410,11 +3350,9 @@ tech_housing_1 = {
 
 	weight_modifier = {
 		factor = 1.5
-
 	}
 
 	ai_weight = {
-
 		modifier = {
 			factor = @housing_ai_tech_factor
 			pop_amount >= 10000
@@ -3458,7 +3396,10 @@ tech_mass_drivers_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -3470,6 +3411,10 @@ tech_mass_drivers_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -3477,12 +3422,9 @@ tech_mass_drivers_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -3524,7 +3466,10 @@ tech_mass_drivers_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -3536,6 +3481,10 @@ tech_mass_drivers_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -3543,7 +3492,7 @@ tech_mass_drivers_3 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3589,6 +3538,10 @@ tech_autocannons_1 = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 0.5
 			NOT = {
 				has_technology = "tech_mass_drivers_1"
@@ -3605,6 +3558,10 @@ tech_autocannons_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -3612,7 +3569,7 @@ tech_autocannons_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3638,7 +3595,10 @@ tech_missiles_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -3650,6 +3610,10 @@ tech_missiles_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -3657,12 +3621,9 @@ tech_missiles_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		country_uses_bio_ships = no
@@ -3687,7 +3648,10 @@ tech_missiles_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -3699,6 +3663,10 @@ tech_missiles_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -3706,7 +3674,7 @@ tech_missiles_3 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3751,7 +3719,10 @@ tech_swarmer_missiles_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -3763,6 +3734,10 @@ tech_swarmer_missiles_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -3770,7 +3745,7 @@ tech_swarmer_missiles_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3788,12 +3763,9 @@ tech_torpedoes_1 = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		OR = {
@@ -3814,7 +3786,10 @@ tech_torpedoes_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -3825,6 +3800,10 @@ tech_torpedoes_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -3843,7 +3822,7 @@ tech_pyroclastic_resonation = {
 	weight = 0 # unlocked via Infernal Tornadoes anomaly
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3861,7 +3840,7 @@ tech_alloy_fossilization = {
 	weight = 0 # unlocked via Chthonian Preservation anomaly
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3879,7 +3858,7 @@ tech_orbital_maneuvers = {
 	weight = 0 # unlocked via Orbital Resonance anomaly
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3901,7 +3880,7 @@ tech_cryovault = {
 	weight = 0 # unlocked via Absolute Zero arc site
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -3920,12 +3899,9 @@ tech_living_test_subjects = {
 	weight = 0 # unlocked via Toxic Matrix arc site
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_shroud_dlc = yes
@@ -3947,7 +3923,7 @@ tech_cloaking_1 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4012,7 +3988,7 @@ tech_detection_array = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4055,7 +4031,7 @@ tech_assisted_detection = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4098,7 +4074,7 @@ tech_unusual_senses = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4127,7 +4103,7 @@ tech_new_numbers = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4151,7 +4127,7 @@ tech_trinary_computing = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4176,7 +4152,7 @@ tech_atmospheric_orbital_mechanics = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4215,7 +4191,7 @@ tech_predatory_tactics = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4259,7 +4235,7 @@ tech_satisfying_insults = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4296,7 +4272,7 @@ tech_compact_living = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4326,7 +4302,7 @@ tech_alien_topography = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4371,7 +4347,7 @@ tech_xeno_aesthetics = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4402,7 +4378,7 @@ tech_lost_building_methods = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4427,7 +4403,7 @@ tech_supreme_alloy = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4451,7 +4427,7 @@ tech_ordered_retreat = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4475,7 +4451,7 @@ tech_temple_of_transportation = {
 	weight = 0
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4489,6 +4465,91 @@ tech_temple_of_transportation = {
 	}
 }
 
+# source vanilla : 00_forceofwill_tech.txt
+tech_galactic_halls = {
+	cost = @tier2cost1
+	area = society
+	tier = 2
+	category = { statecraft }
+	weight = @tier2weight1
+
+	potential = {
+		# Ad Astra : verrou d'age
+		OR = {
+			NOT = { has_origin = origin_adastra }
+			has_country_flag = adastra_completed
+		}
+		has_force_of_will_dlc = yes
+		OR = {
+			exists = ideology
+			is_country_type = rebel # since when copying techs, rebels don't have an ideology yet
+		}
+	}
+
+	prereqfor_desc = {
+		custom = {
+			title = tech_galactic_halls_unlock_tt
+			desc = tech_galactic_halls_unlock_details
+		}
+	}
+
+	weight_modifier = {
+		modifier = {
+			exists = ideology
+			is_fanatic = yes
+			mult = 2
+		}
+    }
+
+	ai_weight = {
+		weight = 1
+		modifier = {
+			add = 10
+			any_owned_colony = {
+				is_affected_by_bad_ideology = { COUNTRY = root }
+			}
+		}
+		modifier = {
+			add = 1
+			any_owned_planet = { is_planet_revolting = yes }
+		}
+		modifier = {
+			add = 5
+			ideology? = { is_ideology_custodian = prev }
+		}
+		modifier = {
+			add = 1
+			ideological_momentum < @ideology_momentum_low
+		}
+		modifier = {
+			add = 5
+			ideological_momentum < @ideology_momentum_moderately_low
+		}
+		modifier = {
+			add = 5
+			ideological_momentum < @ideology_momentum_dangerously_low
+		}
+	}
+}
+
+# source vanilla : 00_forceofwill_tech.txt
+tech_cultural_envoys = {
+	cost = @tier2cost1
+	area = society
+	tier = 2
+	category = { statecraft }
+	weight = 0
+
+	potential = {
+		# Ad Astra : verrou d'age
+		OR = {
+			NOT = { has_origin = origin_adastra }
+			has_country_flag = adastra_completed
+		}
+		has_force_of_will_dlc = yes
+	}
+}
+
 # source vanilla : 00_grand_archive_tech.txt
 tech_galactic_archivism = {
 	cost = @tier2cost1
@@ -4498,7 +4559,7 @@ tech_galactic_archivism = {
 	weight = @tier2weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4547,7 +4608,7 @@ tech_gravity_wells = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4589,7 +4650,7 @@ tech_gravity_snare_capacity_1 = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4610,7 +4671,7 @@ tech_alien_cloning = {
 	prerequisites = { tech_gravity_wells }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4665,7 +4726,7 @@ tech_improved_incubators = {
 	prerequisites = { "tech_alien_cloning" }
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4735,12 +4796,9 @@ tech_boarding_cables = {
 	weight = 0
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_grand_archive_dlc = yes
@@ -4757,7 +4815,7 @@ tech_controlled_mutations = {
 	prerequisites = { tech_alien_cloning }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4808,7 +4866,7 @@ tech_thrusters_bio_integration = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4832,7 +4890,7 @@ tech_hyper_drive_bio_integration = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4856,7 +4914,7 @@ tech_sensors_bio_integration = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4880,7 +4938,7 @@ tech_combat_computers_bio_integration = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4900,7 +4958,7 @@ tech_orbital_arc_furnace = {
     weight = @tier2weight3
 
     potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -4966,7 +5024,7 @@ tech_dyson_swarm = {
     weight = @tier2weight3
 
     potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5039,12 +5097,9 @@ tech_orbital_trash_dispersal = {
 		factor = 0 #Only granted as a deal from Caravan Fleet 3
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -5060,7 +5115,7 @@ tech_waystation_2 = {
 	prerequisites = { "tech_waystation_1" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5153,7 +5208,7 @@ tech_planetary_engineering = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5203,7 +5258,7 @@ tech_hyper_relays = {
 	prerequisites = { "tech_hyper_drive_2" }
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5320,12 +5375,9 @@ tech_basic_science_lab_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -5374,7 +5426,7 @@ tech_curator_lab = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5427,7 +5479,7 @@ tech_archeology_lab = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5469,12 +5521,9 @@ tech_space_science_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -5513,12 +5562,9 @@ tech_space_science_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -5557,7 +5603,7 @@ tech_space_science_3 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5598,7 +5644,7 @@ tech_space_science_4 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5616,12 +5662,9 @@ tech_physics_1 = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_wilderness_empire = no
@@ -5671,7 +5714,7 @@ tech_physics_2 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5757,12 +5800,9 @@ tech_administrative_ai = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -5778,12 +5818,9 @@ tech_cryostasis_1 = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -5852,7 +5889,7 @@ tech_self_aware_logic = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -5927,12 +5964,9 @@ tech_automated_exploration = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -5985,15 +6019,11 @@ tech_combat_computers_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
-		# 1.3 : et seulement si on peut construire des vaisseaux.
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_gameplay_vaisseaux = yes
@@ -6020,12 +6050,9 @@ tech_auxiliary_fire_control = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6045,7 +6072,7 @@ tech_consumer_good_refinement_1 = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6097,12 +6124,9 @@ tech_encryption_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6142,7 +6166,7 @@ tech_encryption_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6184,12 +6208,9 @@ tech_decryption_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6229,7 +6250,7 @@ tech_decryption_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6291,12 +6312,9 @@ tech_fusion_power = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6354,7 +6372,7 @@ tech_cold_fusion_power = {
 
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6380,12 +6398,9 @@ tech_reactor_boosters_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6409,12 +6424,9 @@ tech_reactor_boosters_3 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6462,12 +6474,9 @@ tech_shields_2 = {
 		inline_script = "ai/shield_preference_weight"
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -6511,7 +6520,7 @@ tech_shields_3 = {
 		inline_script = "ai/shield_preference_weight"
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6536,7 +6545,7 @@ tech_shield_rechargers_1 = {
 		inline_script = "ai/shield_preference_weight"
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6561,7 +6570,7 @@ tech_shield_hardeners_1 = {
 		inline_script = "ai/shield_preference_weight"
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6672,7 +6681,7 @@ tech_sensors_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6718,7 +6727,7 @@ tech_power_plant_2 = {
 		factor = @technician_ai_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_atomic = yes
@@ -6762,7 +6771,7 @@ tech_power_plant_3 = {
 		factor = @technician_ai_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6818,7 +6827,7 @@ tech_power_hub_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_space = yes
@@ -6868,7 +6877,7 @@ tech_power_hub_2 = {
 		factor = @energy_grid_ai_factor # Energy grid level 2
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_atomic = yes
@@ -6944,7 +6953,7 @@ tech_hyper_drive_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -6962,7 +6971,7 @@ tech_ftl_inhibitor = {
 	weight = @tier2weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7024,6 +7033,10 @@ tech_lasers_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -7035,6 +7048,10 @@ tech_lasers_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -7042,12 +7059,9 @@ tech_lasers_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -7089,6 +7103,10 @@ tech_lasers_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -7100,6 +7118,10 @@ tech_lasers_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -7107,7 +7129,7 @@ tech_lasers_3 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7153,6 +7175,10 @@ tech_plasma_1 = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 0.5
 			NOT = {
 				has_technology = "tech_lasers_1"
@@ -7169,6 +7195,10 @@ tech_plasma_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -7176,7 +7206,7 @@ tech_plasma_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7216,6 +7246,10 @@ tech_disruptors_1 = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 0.5
 			NOT = {
 				has_technology = "tech_lasers_1"
@@ -7232,6 +7266,10 @@ tech_disruptors_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -7239,7 +7277,7 @@ tech_disruptors_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7281,7 +7319,7 @@ tech_pd_tracking_2 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7318,6 +7356,10 @@ tech_mining_drone_weapon_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -7325,7 +7367,7 @@ tech_mining_drone_weapon_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7351,6 +7393,10 @@ tech_space_cloud_weapon_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -7358,7 +7404,7 @@ tech_space_cloud_weapon_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7375,7 +7421,7 @@ tech_psionic_suppression = {
 	weight = @tier2weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7460,12 +7506,9 @@ tech_space_trading = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_regular_empire = yes
@@ -7542,6 +7585,10 @@ tech_eco_simulation = {
 			has_ethic = ethic_fanatic_pacifist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_pacifist
+		}
+		modifier = {
 			factor = 2
 			has_relic = r_pox_sample
 		}
@@ -7578,9 +7625,13 @@ tech_eco_simulation = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_pacifist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_pacifist
+		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_machine = yes
@@ -7602,7 +7653,7 @@ tech_gene_crops = {
 	}
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_atomic = yes
@@ -7653,6 +7704,10 @@ tech_gene_crops = {
 			has_ethic = ethic_fanatic_pacifist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_pacifist
+		}
+		modifier = {
 			factor = 2
 			has_relic = r_pox_sample
 		}
@@ -7671,6 +7726,10 @@ tech_gene_crops = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_pacifist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_pacifist
 		}
 	}
 }
@@ -7776,7 +7835,7 @@ tech_food_processing_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_space = yes
@@ -7794,12 +7853,9 @@ tech_society_1 = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_wilderness_empire = no
@@ -7852,7 +7908,7 @@ tech_society_2 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -7910,12 +7966,9 @@ tech_alien_life_studies = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_regular_empire = yes
@@ -7939,6 +7992,16 @@ tech_alien_life_studies = {
 				has_ethic = ethic_fanatic_xenophile
 				AND = {
 					has_ethic = ethic_fanatic_xenophobe
+					NOT = { has_ai_personality = xenophobic_isolationists }
+				}
+			}
+		}
+		modifier = {
+			factor = 4
+			OR = {
+				has_ethic = ethic_absolute_xenophile
+				AND = {
+					has_ethic = ethic_absolute_xenophobe
 					NOT = { has_ai_personality = xenophobic_isolationists }
 				}
 			}
@@ -7994,6 +8057,16 @@ tech_alien_life_studies = {
 			}
 		}
 		modifier = {
+			factor = 1.75
+			OR = {
+				has_ethic = ethic_absolute_xenophile
+				AND = {
+					has_ethic = ethic_absolute_xenophobe
+					NOT = { has_ai_personality = xenophobic_isolationists }
+				}
+			}
+		}
+		modifier = {
 			factor = 0
 			NOT = { has_country_flag = first_alien_life }
 		}
@@ -8021,7 +8094,7 @@ tech_colonization_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8050,7 +8123,7 @@ tech_colonization_3 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8068,12 +8141,9 @@ tech_frontier_health = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_regular_empire = yes
@@ -8107,7 +8177,7 @@ tech_frontier_hospital = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8146,7 +8216,7 @@ tech_mountain_range = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8218,7 +8288,7 @@ tech_volcano = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8298,7 +8368,7 @@ tech_dangerous_wildlife = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8368,12 +8438,9 @@ tech_dense_jungle = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -8440,12 +8507,9 @@ tech_quicksand_basin = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -8512,12 +8576,9 @@ tech_noxious_swamp = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -8584,12 +8645,9 @@ tech_massive_glacier = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -8656,12 +8714,9 @@ tech_toxic_kelp = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -8728,12 +8783,9 @@ tech_deep_sinkhole = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_nomadic = no
@@ -8805,7 +8857,7 @@ tech_terrestrial_sculpting = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8908,7 +8960,7 @@ tech_volcanic_forge = {
 	is_rare = yes
 	weight = @tier2weight1
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -8946,7 +8998,7 @@ tech_volcanic_terraforming = {
 		"tech_volcano"
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9030,7 +9082,7 @@ tech_genome_mapping = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_vanilla_open_atomic = yes
@@ -9107,7 +9159,7 @@ tech_vitality_boosters = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9169,7 +9221,7 @@ tech_epigenetic_triggers = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9196,6 +9248,10 @@ tech_epigenetic_triggers = {
 
 	weight_modifier = {
 		modifier = {
+			factor = 0.25
+			has_ethic = ethic_absolute_xenophobe
+		}
+		modifier = {
 			factor = 0.5
 			has_ethic = ethic_fanatic_xenophobe
 		}
@@ -9210,6 +9266,10 @@ tech_epigenetic_triggers = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_xenophile
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_xenophile
 		}
 		modifier = {
 			factor = 2
@@ -9252,6 +9312,10 @@ tech_epigenetic_triggers = {
 
 	ai_weight = {
 		modifier = {
+			factor = 0.25
+			has_ethic = ethic_absolute_xenophobe
+		}
+		modifier = {
 			factor = 0.5
 			has_ethic = ethic_fanatic_xenophobe
 		}
@@ -9267,6 +9331,10 @@ tech_epigenetic_triggers = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_xenophile
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_xenophile
+		}
 	}
 }
 
@@ -9280,7 +9348,7 @@ tech_cloning = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9328,6 +9396,18 @@ tech_cloning = {
 
 	ai_weight = {
 		factor = @pop_growth_tech_ai_factor
+		modifier = {
+			factor = 5
+			is_regular_empire = yes
+			OR = {
+				has_policy_flag = robots_outlawed
+				has_ascension_perk = ap_engineered_evolution
+				NOR = {
+					has_ai_personality_behaviour = robot_exploiter
+					has_ai_personality_behaviour = robot_liberator
+				}
+			}
+		}
 	}
 }
 
@@ -9342,7 +9422,7 @@ tech_gene_banks = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9419,15 +9499,11 @@ tech_doctrine_fleet_size_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
-		# 1.3 : et seulement si on peut construire des vaisseaux.
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_gameplay_vaisseaux = yes
@@ -9465,7 +9541,7 @@ tech_doctrine_fleet_size_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9498,7 +9574,7 @@ tech_interstellar_fleet_traditions = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9535,15 +9611,11 @@ tech_doctrine_navy_size_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
-		# 1.3 : et seulement si on peut construire des vaisseaux.
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			adastra_gameplay_vaisseaux = yes
@@ -9581,7 +9653,7 @@ tech_doctrine_navy_size_2 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9631,12 +9703,9 @@ tech_ground_defense_planning = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -9687,7 +9756,7 @@ tech_global_defense_grid = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9735,7 +9804,7 @@ tech_galactic_ambitions = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9793,7 +9862,7 @@ tech_interstellar_campaigns = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9838,9 +9907,7 @@ tech_planetary_unification = {
 		factor = @capital_tech_ai_factor
 		modifier = {
 			factor = 0.75
-			NOT = {
-				is_pacifist = yes
-			}
+			is_pacifist = no
 		}
 		modifier = {
 			factor = 1.25
@@ -9850,15 +9917,15 @@ tech_planetary_unification = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_authoritarian
 		}
-
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_authoritarian
+		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -9902,7 +9969,7 @@ tech_colonial_centralization = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9966,7 +10033,7 @@ tech_planetary_infrastructure_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -9991,7 +10058,7 @@ tech_subdermal_stimulation = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10069,12 +10136,9 @@ tech_adaptive_bureaucracy = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -10090,7 +10154,7 @@ tech_effective_bureaucracy = {
 	weight = @tier2weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10167,7 +10231,7 @@ tech_colonial_bureaucracy = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10185,7 +10249,7 @@ tech_living_state = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10236,7 +10300,7 @@ tech_autonomous_agents = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10285,12 +10349,9 @@ tech_neural_implants = {
 	# unlocks slave processing plant, slave armies
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_regular_empire = yes
@@ -10359,7 +10420,7 @@ tech_artificial_moral_codes = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10391,7 +10452,7 @@ tech_unity_of_purpose = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10419,12 +10480,9 @@ tech_hyper_entertainment_forum = {
 	weight = @tier1weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_gestalt = no
@@ -10457,12 +10515,9 @@ tech_cultural_heritage = {
 	weight = @tier1weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_wilderness_empire = no
@@ -10542,7 +10597,7 @@ tech_heritage_site = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10560,7 +10615,7 @@ tech_holographic_rituals = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10601,7 +10656,7 @@ tech_hive_cluster = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10627,7 +10682,7 @@ tech_wilderness_cluster = {
 
 	ai_weight = { }
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10646,7 +10701,7 @@ tech_penal_colonies = {
 	is_rare = yes
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10693,7 +10748,7 @@ tech_resort_colonies = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10725,7 +10780,7 @@ tech_slave_colonies = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10772,12 +10827,9 @@ tech_federation_code = {
 	weight = @tier2weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		OR = {
@@ -10807,6 +10859,10 @@ tech_federation_code = {
 			is_galactic_community_member = yes
 		}
 		modifier = {
+			factor = 2.75
+			has_ethic = ethic_absolute_xenophile
+		}
+		modifier = {
 			factor = 2
 			has_ethic = ethic_fanatic_xenophile
 		}
@@ -10821,11 +10877,18 @@ tech_federation_code = {
 		modifier = {
 			factor = 0.25
 			has_ethic = ethic_fanatic_xenophobe
+		}
+		modifier = {
+			factor = 0.1
+			has_ethic = ethic_absolute_xenophobe
 		}
 	}
 
 	ai_weight = {
-
+		modifier = {
+			factor = 2.75
+			has_ethic = ethic_absolute_xenophile
+		}
 		modifier = {
 			factor = 2
 			has_ethic = ethic_fanatic_xenophile
@@ -10841,6 +10904,10 @@ tech_federation_code = {
 		modifier = {
 			factor = 0.25
 			has_ethic = ethic_fanatic_xenophobe
+		}
+		modifier = {
+			factor = 0.1
+			has_ethic = ethic_absolute_xenophobe
 		}
 	}
 }
@@ -10855,7 +10922,7 @@ tech_xeno_diplomacy = {
 	weight = @tier2weight1
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10881,6 +10948,10 @@ tech_xeno_diplomacy = {
 			has_ethic = ethic_fanatic_xenophile
 		}
 		modifier = {
+			factor = 2.75
+			has_ethic = ethic_absolute_xenophile
+		}
+		modifier = {
 			factor = 2
 			is_galactic_community_member = yes
 		}
@@ -10899,6 +10970,10 @@ tech_xeno_diplomacy = {
 		modifier = {
 			factor = 2
 			has_ethic = ethic_fanatic_xenophile
+		}
+		modifier = {
+			factor = 2.75
+			has_ethic = ethic_absolute_xenophile
 		}
 		modifier = {
 			factor = 0.01
@@ -10935,7 +11010,7 @@ tech_capital_productivity_1 = {
 
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -10954,12 +11029,9 @@ tech_xeno_linguistics = {
 	is_rare = yes
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		has_paragon_dlc = yes
@@ -10998,7 +11070,7 @@ tech_node_reformatting_1 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11073,7 +11145,7 @@ tech_node_culling_1 = {
 	weight = @tier2weight3
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11176,12 +11248,9 @@ tech_bio_reactor = {
 	is_rare = yes
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		is_wilderness_empire = no
@@ -11220,7 +11289,7 @@ tech_bio_reactor_2 = {
 	is_rare = yes
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11267,6 +11336,10 @@ tech_amoeba_strike_craft_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -11274,7 +11347,7 @@ tech_amoeba_strike_craft_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra : verrou d'age (tier 2)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11299,6 +11372,10 @@ tech_space_whale_weapon_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -11306,12 +11383,9 @@ tech_space_whale_weapon_1 = {
 		}
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 	}
@@ -11330,7 +11404,7 @@ tech_enhanced_cryosleep_sedatives = {
 		pop_organic_resettlement_cost_mult = -0.3
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11363,7 +11437,7 @@ tech_mine_betharian = {
 		factor = @zone_clear_ai_tech_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11428,7 +11502,7 @@ tech_mine_volatile_motes = {
 		factor = @strategic_resource_ai_tech_factor #important resource
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11480,7 +11554,7 @@ tech_volatile_motes = {
 		factor = @strategic_resource_ai_tech_factor #important resource
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11546,7 +11620,7 @@ tech_mine_exotic_gases = {
 		factor = @strategic_resource_ai_tech_factor #important resource
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11597,7 +11671,7 @@ tech_exotic_gases = {
 		factor = @strategic_resource_ai_tech_factor #important resource
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11666,7 +11740,7 @@ tech_mine_rare_crystals = {
 		factor = @strategic_resource_ai_tech_factor #strategic resource
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11718,7 +11792,7 @@ tech_rare_crystals = {
 		factor = @strategic_resource_ai_tech_factor
 	}
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11736,7 +11810,7 @@ tech_nanite_transmutation = {
 	is_rare = yes
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11792,12 +11866,9 @@ tech_robomodding_m = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		OR = {
@@ -11834,12 +11905,9 @@ tech_robomodding = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
-		# 1.3 : ce n'est pas une technologie de depart. Dans une partie
-		# classique on la CHERCHE ; un empire confine n'a donc aucune raison
-		# de se la voir proposer avant d'etre sorti. Elle attend l'emergence.
 			has_country_flag = adastra_completed
 		}
 		NOR = {
@@ -11893,7 +11961,7 @@ tech_robomodding_points_1 = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11947,7 +12015,7 @@ tech_adaptive_combat_algorithms = {
 	weight = @tier2weight2
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
@@ -11981,7 +12049,7 @@ tech_micro_replicators = {
 	}
 
 	potential = {
-		# Ad Astra 1.1 : verrou d'age (tier 1)
+		# Ad Astra : verrou d'age
 		OR = {
 			NOT = { has_origin = origin_adastra }
 			has_country_flag = adastra_completed
