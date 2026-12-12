@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Ad Astra 1.2 - genere les 11 batiments d'epoque, leurs sprites et leur
-localisation FR/EN a partir de tools/age_buildings_data.py.
+localisation FR/EN/ZH a partir de tools/age_buildings_data.py.
 
 Le gabarit d'un batiment est concentre dans build_block() : si la 4.4 refuse un
 champ, il se corrige ici une seule fois pour les 11 batiments.
@@ -116,16 +116,46 @@ def gen_buildings():
 
 
 def gen_loc(lang):
-    kn, kd = ("fr", "dfr") if lang == "french" else ("en", "den")
-    out = ["﻿l_%s:" % lang,
+    # 12/12 : la langue secondaire (chinois simplifie) reste non bloquante :
+    # une entree nouvellement ajoutee sans champs zh/dzh est ignoree avec un
+    # avertissement clair afin de ne jamais bloquer le developpement FR/EN.
+    if lang == "french":
+        kn, kd = "fr", "dfr"
+    elif lang == "english":
+        kn, kd = "en", "den"
+    elif lang == "simp_chinese":
+        kn, kd = "zh", "dzh"
+    else:
+        raise ValueError("langue inconnue : %s" % lang)
+
+    out = ["\ufeffl_%s:" % lang,
            " # Ad Astra 1.2 - batiments d'epoque. GENERE par tools/gen_age_buildings.py."]
+    manquants = []
+
+    def emit(item):
+        nom = item.get(kn)
+        desc = item.get(kd)
+        if lang == "simp_chinese":
+            if nom:
+                out.append(' %s:0 "%s"' % (item["key"], nom))
+            else:
+                manquants.append(item["key"])
+            if desc:
+                out.append(' %s_desc:0 "%s"' % (item["key"], desc))
+            else:
+                manquants.append("%s_desc" % item["key"])
+        else:
+            out.append(' %s:0 "%s"' % (item["key"], nom))
+            out.append(' %s_desc:0 "%s"' % (item["key"], desc))
+
     for b in BUILDINGS:
-        out.append(' %s:0 "%s"' % (b["key"], b[kn]))
-        out.append(' %s_desc:0 "%s"' % (b["key"], b[kd]))
+        emit(b)
     out.append(" # Chaine des capitales d'epoque")
     for c in CAPITAL_CHAIN:
-        out.append(' %s:0 "%s"' % (c["key"], c[kn]))
-        out.append(' %s_desc:0 "%s"' % (c["key"], c[kd]))
+        emit(c)
+    if manquants:
+        print("  avertissement %s : %d cle(s) ignoree(s) faute de traduction (%s)"
+              % (lang, len(manquants), ", ".join(manquants[:5])))
     return "\n".join(out) + "\n"
 
 
@@ -267,6 +297,8 @@ def main():
           gen_loc("french"))
     write(os.path.join(ROOT, "localisation", "english", "adastra_buildings_l_english.yml"),
           gen_loc("english"))
+    write(os.path.join(ROOT, "localisation", "simp_chinese", "adastra_buildings_l_simp_chinese.yml"),
+          gen_loc("simp_chinese"))
     print("OK")
 
 

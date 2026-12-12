@@ -23,8 +23,10 @@ SORTIES = (
     "ad_astra/common/buildings/zzz_adastra_capital.txt",
     "ad_astra/localisation/french/adastra_ages_l_french.yml",
     "ad_astra/localisation/english/adastra_ages_l_english.yml",
+    "ad_astra/localisation/simp_chinese/adastra_ages_l_simp_chinese.yml",
     "ad_astra/localisation/french/adastra_buildings_l_french.yml",
     "ad_astra/localisation/english/adastra_buildings_l_english.yml",
+    "ad_astra/localisation/simp_chinese/adastra_buildings_l_simp_chinese.yml",
     "ad_astra/interface/adastra_event_pictures.gfx",
 )
 

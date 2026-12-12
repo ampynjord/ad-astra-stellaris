@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Ad Astra 1.2 - génère les 50 technologies d'âge, leur localisation FR/EN
+"""Ad Astra 1.2 - génère les 50 technologies d'âge, leur localisation FR/EN/ZH
 et les déclencheurs scriptés qui font passer les techs custom AVANT le vanilla.
 
 Usage :  python3 tools/gen_age_techs.py [racine_du_mod]
@@ -24,16 +24,26 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ad_astra")
 
 AREAS = ("physics", "society", "engineering")
+# 12/12 : les sources d'annonces peuvent fournir (fr, en) ou (fr, en, zh).
+# Un troisieme element absent/None reste non bloquant pour le chinois simplifie.
 ANNONCES = {}
 for _source in (UNLOCKS, GAMEPLAY_ANNOUNCEMENTS, specialization_unlocks(),
                 city_zone_slot_unlocks()):
     for _tech, _textes in _source.items():
+        _fr_en_zh = (_textes[0], _textes[1], _textes[2] if len(_textes) > 2 else None)
         if _tech in ANNONCES:
-            ANNONCES[_tech] = tuple(
-                "%s %s" % (ANNONCES[_tech][i], _textes[i])
-                for i in range(2))
+            _prev = ANNONCES[_tech]
+            if _prev[2] and _fr_en_zh[2]:
+                _zh = "%s%s" % (_prev[2], _fr_en_zh[2])
+            else:
+                _zh = _prev[2] or _fr_en_zh[2]
+            ANNONCES[_tech] = (
+                "%s %s" % (_prev[0], _fr_en_zh[0]),
+                "%s %s" % (_prev[1], _fr_en_zh[1]),
+                _zh,
+            )
         else:
-            ANNONCES[_tech] = _textes
+            ANNONCES[_tech] = _fr_en_zh
 
 # Noms anglais des batiments d'epoque cites dans les descriptions.
 BATIMENTS_EN = {
@@ -48,6 +58,20 @@ BATIMENTS_EN = {
     "Manufacture": "Manufactory",
     "Station de radiodiffusion": "Broadcasting Station",
     "École publique": "Public School",
+}
+# 12/12 : noms chinois des batiments d'epoque cites dans les descriptions.
+BATIMENTS_ZH = {
+    "Monument des ancêtres": "先祖纪念碑",
+    "Grenier": "粮仓",
+    "Fonderie": "铸造工坊",
+    "Maison des tablettes": "泥板书库",
+    "Tribunal": "法院",
+    "Moulin": "磨坊",
+    "Citadelle": "城塞",
+    "Université": "大学",
+    "Manufacture": "制造工场",
+    "Station de radiodiffusion": "广播电台",
+    "École publique": "公立学校",
 }
 HEADER = ("# Ad Astra 1.2 - Les Ages : arborescence historique (50 techs, tier 0).\n"
           "# FICHIER GENERE PAR tools/gen_age_techs.py - NE PAS EDITER A LA MAIN.\n"
@@ -392,28 +416,63 @@ def gen_loc(lang):
     ressource qu'une techno fait exister, ni le batiment qu'elle ouvre, ni le
     palier de capitale. Sans ces lignes, le joueur cherche a l'aveugle.
     §Y ... §! : le jaune du jeu de base, celui des effets."""
-    key_name, key_desc = ("fr", "dfr") if lang == "french" else ("en", "den")
+    if lang == "french":
+        key_name, key_desc, idx = "fr", "dfr", 0
+    elif lang == "english":
+        key_name, key_desc, idx = "en", "den", 1
+    elif lang == "simp_chinese":
+        key_name, key_desc, idx = "zh", "dzh", 2
+    else:
+        raise ValueError("langue inconnue : %s" % lang)
+
     fr = lang == "french"
-    idx = 0 if fr else 1
+    zh = lang == "simp_chinese"
     out = ["\ufeffl_%s:" % lang,
            " # Ad Astra 1.2 - Les Ages. GENERE par tools/gen_age_techs.py."]
+    manquants = []
     for age, _flag, _cost, _vflag in AGES:
         out.append(" # --- %s ---" % age)
         for t in TECHS[age]:
-            desc = t[key_desc]
+            nom_tech = t.get(key_name)
+            desc = t.get(key_desc)
+            if zh:
+                # 12/12 : sauter proprement les entrees sans traduction chinoise
+                # pour ne jamais bloquer les ajouts FR/EN.
+                if nom_tech:
+                    out.append(' %s:0 "%s"' % (t["key"], nom_tech))
+                else:
+                    manquants.append(t["key"])
+                if not desc:
+                    manquants.append("%s_desc" % t["key"])
+                    continue
+            else:
+                out.append(' %s:0 "%s"' % (t["key"], nom_tech))
+
             extra = []
             if t["unlocks"]:
                 # 1.4 : le nom anglais du batiment - la version anglaise avait
                 # ete corrigee a la main et le generateur l'ecrasait.
-                nom = t["unlocks"] if fr else BATIMENTS_EN.get(t["unlocks"], t["unlocks"])
-                extra.append(("Débloque le bâtiment : %s." if fr
-                              else "Unlocks the building: %s.") % nom)
+                if fr:
+                    nom = t["unlocks"]
+                    extra.append("Débloque le bâtiment : %s." % nom)
+                elif zh:
+                    nom = BATIMENTS_ZH.get(t["unlocks"])
+                    if nom:
+                        extra.append("解锁建筑：%s。" % nom)
+                else:
+                    nom = BATIMENTS_EN.get(t["unlocks"], t["unlocks"])
+                    extra.append("Unlocks the building: %s." % nom)
             if t["key"] in ANNONCES:
-                extra.append(ANNONCES[t["key"]][idx])
+                annonce = ANNONCES[t["key"]][idx]
+                if annonce:
+                    extra.append(annonce)
             if extra:
-                desc += "\\n\\n§Y" + " ".join(extra) + "§!"
-            out.append(' %s:0 "%s"' % (t["key"], t[key_name]))
+                sep = "" if zh else " "
+                desc += "\\n\\n§Y" + sep.join(extra) + "§!"
             out.append(' %s_desc:0 "%s"' % (t["key"], desc))
+    if manquants:
+        print("  avertissement %s : %d cle(s) ignoree(s) faute de traduction (%s)"
+              % (lang, len(manquants), ", ".join(manquants[:5])))
     return "\n".join(out) + "\n"
 
 
@@ -576,6 +635,8 @@ def main():
           gen_loc("french"))
     write(os.path.join(ROOT, "localisation", "english", "adastra_ages_l_english.yml"),
           gen_loc("english"))
+    write(os.path.join(ROOT, "localisation", "simp_chinese", "adastra_ages_l_simp_chinese.yml"),
+          gen_loc("simp_chinese"))
     print("OK")
 
 
